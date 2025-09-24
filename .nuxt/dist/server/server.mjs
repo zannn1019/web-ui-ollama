@@ -1,0 +1,1 @@
+export { default } from "file:///home/zan/Project/ollama-ui/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
